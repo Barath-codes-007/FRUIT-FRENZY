@@ -1,0 +1,3230 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "worldId": 1,
+      "name": "Classic Orchard",
+      "themeKey": "orchard",
+      "musicKey": "music_orchard",
+      "skyTopHex": "#7FD0F2",
+      "skyBottomHex": "#EAF6D4",
+      "accentHex": "#78B833",
+      "starsRequired": 0,
+      "description": "Sunlit morning orchard \u2014 master clean slicing & crisp launcher shots."
+    },
+    {
+      "worldId": 2,
+      "name": "Moving Jungle",
+      "themeKey": "jungle",
+      "musicKey": "music_jungle",
+      "skyTopHex": "#1F6E5C",
+      "skyBottomHex": "#BFE09A",
+      "accentHex": "#F59E0B",
+      "starsRequired": 12,
+      "description": "Shifting vines, drifting targets, crosswinds & mirrored formations."
+    },
+    {
+      "worldId": 3,
+      "name": "Bounce Arena",
+      "themeKey": "bounce",
+      "musicKey": "music_bounce",
+      "skyTopHex": "#2D4A8C",
+      "skyBottomHex": "#7BC8F6",
+      "accentHex": "#E06D3B",
+      "starsRequired": 26,
+      "description": "Terracotta bumpers, bank shots, gravity flips & quake courts."
+    },
+    {
+      "worldId": 4,
+      "name": "Spinning Galaxy",
+      "themeKey": "galaxy",
+      "musicKey": "music_galaxy",
+      "skyTopHex": "#131633",
+      "skyBottomHex": "#3C2A6E",
+      "accentHex": "#67E8F9",
+      "starsRequired": 42,
+      "description": "Orbital rings, figure-eight trajectories, zero-G drift & eclipses."
+    },
+    {
+      "worldId": 5,
+      "name": "Obstacle Factory",
+      "themeKey": "factory",
+      "musicKey": "music_factory",
+      "skyTopHex": "#2B303A",
+      "skyBottomHex": "#5E6B7A",
+      "accentHex": "#D97706",
+      "starsRequired": 60,
+      "description": "Steel shields, moving gates, blackout assembly lines & overclocked speed."
+    },
+    {
+      "worldId": 6,
+      "name": "Fruit Boss Arena",
+      "themeKey": "boss",
+      "musicKey": "music_boss",
+      "skyTopHex": "#4C1130",
+      "skyBottomHex": "#D9532F",
+      "accentHex": "#F5C542",
+      "starsRequired": 80,
+      "description": "Royal showdown featuring 3 giant multi-phase fruit bosses!"
+    }
+  ],
+  "levels": [
+    {
+      "levelId": 1,
+      "worldId": 1,
+      "worldIndex": 1,
+      "name": "First Harvest",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 12,
+      "timeLimitSeconds": 50,
+      "maxAmmo": 0,
+      "maxLives": 4,
+      "difficulty": 1,
+      "starThresholds": [
+        900,
+        1600,
+        2400
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "apple",
+        "orange"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.1,
+      "coinReward": 28,
+      "description": "First Harvest (Slice) \u2014 SliceCount: 12"
+    },
+    {
+      "levelId": 2,
+      "worldId": 1,
+      "worldIndex": 2,
+      "name": "Orchard Toss",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 8,
+      "timeLimitSeconds": 55,
+      "maxAmmo": 14,
+      "maxLives": 3,
+      "difficulty": 1,
+      "starThresholds": [
+        800,
+        1500,
+        2200
+      ],
+      "movementPattern": "Stationary",
+      "fruitPool": [
+        "apple",
+        "orange",
+        "watermelon"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.08,
+      "coinReward": 28,
+      "description": "Orchard Toss (Shooter) \u2014 HitTargets: 8"
+    },
+    {
+      "levelId": 3,
+      "worldId": 1,
+      "worldIndex": 3,
+      "name": "Crisp Ribbon",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 1800,
+      "timeLimitSeconds": 50,
+      "maxAmmo": 0,
+      "maxLives": 4,
+      "difficulty": 1,
+      "starThresholds": [
+        1200,
+        1800,
+        2800
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "apple",
+        "banana",
+        "strawberry"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 28,
+      "description": "Crisp Ribbon (Slice) \u2014 Score: 1800"
+    },
+    {
+      "levelId": 4,
+      "worldId": 1,
+      "worldIndex": 4,
+      "name": "Golden Aim",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 10,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 15,
+      "maxLives": 3,
+      "difficulty": 2,
+      "starThresholds": [
+        1000,
+        1800,
+        2700
+      ],
+      "movementPattern": "Stationary",
+      "fruitPool": [
+        "apple",
+        "orange",
+        "banana"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Crate",
+          "x": -1.4,
+          "y": 1.2,
+          "width": 0.85,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.16,
+      "coinReward": 36,
+      "description": "Golden Aim (Shooter) \u2014 HitTargets: 10"
+    },
+    {
+      "levelId": 5,
+      "worldId": 1,
+      "worldIndex": 5,
+      "name": "Triple Fan",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 18,
+      "timeLimitSeconds": 55,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 2,
+      "starThresholds": [
+        1600,
+        2600,
+        3800
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "apple",
+        "orange",
+        "watermelon",
+        "banana"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 36,
+      "description": "Triple Fan (Slice) \u2014 SliceCount: 18"
+    },
+    {
+      "levelId": 6,
+      "worldId": 1,
+      "worldIndex": 6,
+      "name": "Calm Breeze",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 9,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 12,
+      "maxLives": 3,
+      "difficulty": 2,
+      "starThresholds": [
+        1200,
+        2200,
+        3300
+      ],
+      "movementPattern": "Stationary",
+      "fruitPool": [
+        "apple",
+        "orange",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Wind",
+          "strength": 1.2,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Precision",
+          "strength": 0.75,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 36,
+      "description": "Calm Breeze (Shooter) \u2014 Precision: 9"
+    },
+    {
+      "levelId": 7,
+      "worldId": 1,
+      "worldIndex": 7,
+      "name": "Sweet Cascade",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 22,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 2,
+      "starThresholds": [
+        2000,
+        3200,
+        4500
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "apple",
+        "orange",
+        "watermelon",
+        "banana",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "SlowMotion",
+          "strength": 0.65,
+          "interval": 14,
+          "duration": 4
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 36,
+      "description": "Sweet Cascade (Slice) \u2014 SliceCount: 22"
+    },
+    {
+      "levelId": 8,
+      "worldId": 1,
+      "worldIndex": 8,
+      "name": "Melon Lineup",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 12,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 16,
+      "maxLives": 3,
+      "difficulty": 3,
+      "starThresholds": [
+        1600,
+        2600,
+        3900
+      ],
+      "movementPattern": "Stationary",
+      "fruitPool": [
+        "watermelon",
+        "pineapple",
+        "apple"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Crate",
+          "x": 1.3,
+          "y": 0.6,
+          "width": 0.85,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 44,
+      "description": "Melon Lineup (Shooter) \u2014 HitTargets: 12"
+    },
+    {
+      "levelId": 9,
+      "worldId": 1,
+      "worldIndex": 9,
+      "name": "Harvest Gust",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 2800,
+      "timeLimitSeconds": 55,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 3,
+      "starThresholds": [
+        1800,
+        2800,
+        4200
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "apple",
+        "orange",
+        "watermelon",
+        "banana",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Wind",
+          "strength": 1.8,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 44,
+      "description": "Harvest Gust (Slice) \u2014 Score: 2800"
+    },
+    {
+      "levelId": 10,
+      "worldId": 1,
+      "worldIndex": 10,
+      "name": "Precision Orchard",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 10,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 12,
+      "maxLives": 3,
+      "difficulty": 3,
+      "starThresholds": [
+        1700,
+        2900,
+        4300
+      ],
+      "movementPattern": "Stationary",
+      "fruitPool": [
+        "strawberry",
+        "banana",
+        "apple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Precision",
+          "strength": 0.8,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Barrier",
+          "x": 0.0,
+          "y": 0.2,
+          "width": 1.1,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 44,
+      "description": "Precision Orchard (Shooter) \u2014 Precision: 10"
+    },
+    {
+      "levelId": 11,
+      "worldId": 1,
+      "worldIndex": 11,
+      "name": "Sunset Survival",
+      "mode": "Slice",
+      "objectiveType": "SurviveTime",
+      "targetCount": 45,
+      "timeLimitSeconds": 45,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 3,
+      "starThresholds": [
+        2200,
+        3500,
+        5200
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "apple",
+        "orange",
+        "watermelon",
+        "banana",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Survival",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.2,
+      "coinReward": 44,
+      "description": "Sunset Survival (Slice) \u2014 SurviveTime: 45"
+    },
+    {
+      "levelId": 12,
+      "worldId": 2,
+      "worldIndex": 1,
+      "name": "Canopy Sweep",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 10,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 16,
+      "maxLives": 3,
+      "difficulty": 3,
+      "starThresholds": [
+        1600,
+        2600,
+        3800
+      ],
+      "movementPattern": "HorizontalPatrol",
+      "fruitPool": [
+        "mango",
+        "coconut"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 44,
+      "description": "Canopy Sweep (Shooter) \u2014 HitTargets: 10"
+    },
+    {
+      "levelId": 13,
+      "worldId": 2,
+      "worldIndex": 2,
+      "name": "Vine Arcs",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 24,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 3,
+      "starThresholds": [
+        2200,
+        3600,
+        5100
+      ],
+      "movementPattern": "HorizontalPatrol",
+      "fruitPool": [
+        "coconut",
+        "mango",
+        "grapes",
+        "pineapple"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 44,
+      "description": "Vine Arcs (Slice) \u2014 SliceCount: 24"
+    },
+    {
+      "levelId": 14,
+      "worldId": 2,
+      "worldIndex": 3,
+      "name": "Rising Tides",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 11,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 17,
+      "maxLives": 3,
+      "difficulty": 4,
+      "starThresholds": [
+        1800,
+        2900,
+        4200
+      ],
+      "movementPattern": "VerticalPatrol",
+      "fruitPool": [
+        "mango",
+        "grapes",
+        "banana"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 52,
+      "description": "Rising Tides (Shooter) \u2014 HitTargets: 11"
+    },
+    {
+      "levelId": 15,
+      "worldId": 2,
+      "worldIndex": 4,
+      "name": "Monsoon Wind",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 3600,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 4,
+      "starThresholds": [
+        2400,
+        3600,
+        5400
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "coconut",
+        "mango",
+        "grapes",
+        "pineapple",
+        "banana",
+        "watermelon"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Wind",
+          "strength": 2.8,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 52,
+      "description": "Monsoon Wind (Slice) \u2014 Score: 3600"
+    },
+    {
+      "levelId": 16,
+      "worldId": 2,
+      "worldIndex": 5,
+      "name": "Jungle Drift",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 12,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 18,
+      "maxLives": 3,
+      "difficulty": 4,
+      "starThresholds": [
+        2000,
+        3200,
+        4800
+      ],
+      "movementPattern": "RandomDrift",
+      "fruitPool": [
+        "coconut",
+        "mango",
+        "grapes"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Barrier",
+          "x": 0.0,
+          "y": 0.5,
+          "width": 1.3,
+          "speed": 1.1,
+          "range": 1.4,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 52,
+      "description": "Jungle Drift (Shooter) \u2014 HitTargets: 12"
+    },
+    {
+      "levelId": 17,
+      "worldId": 2,
+      "worldIndex": 6,
+      "name": "Mirror Canopy",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 26,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 4,
+      "starThresholds": [
+        2600,
+        4000,
+        5800
+      ],
+      "movementPattern": "MirroredPair",
+      "fruitPool": [
+        "coconut",
+        "mango",
+        "grapes",
+        "pineapple",
+        "banana",
+        "watermelon"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "MirrorMovement",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 52,
+      "description": "Mirror Canopy (Slice) \u2014 SliceCount: 26"
+    },
+    {
+      "levelId": 18,
+      "worldId": 2,
+      "worldIndex": 7,
+      "name": "Coconut Crack",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 10,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 18,
+      "maxLives": 3,
+      "difficulty": 5,
+      "starThresholds": [
+        2200,
+        3400,
+        5000
+      ],
+      "movementPattern": "HorizontalPatrol",
+      "fruitPool": [
+        "coconut",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Earthquake",
+          "strength": 0.35,
+          "interval": 12,
+          "duration": 3
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 60,
+      "description": "Coconut Crack (Shooter) \u2014 HitTargets: 10"
+    },
+    {
+      "levelId": 19,
+      "worldId": 2,
+      "worldIndex": 8,
+      "name": "Tempest Blitz",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 4200,
+      "timeLimitSeconds": 55,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 5,
+      "starThresholds": [
+        2800,
+        4200,
+        6200
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "coconut",
+        "mango",
+        "grapes",
+        "pineapple",
+        "banana",
+        "watermelon"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "SpeedRush",
+          "strength": 1.35,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.2,
+      "coinReward": 60,
+      "description": "Tempest Blitz (Slice) \u2014 Score: 4200"
+    },
+    {
+      "levelId": 20,
+      "worldId": 2,
+      "worldIndex": 9,
+      "name": "Twin Vines",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 12,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 15,
+      "maxLives": 3,
+      "difficulty": 5,
+      "starThresholds": [
+        2400,
+        3800,
+        5600
+      ],
+      "movementPattern": "MirroredPair",
+      "fruitPool": [
+        "mango",
+        "grapes",
+        "strawberry"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "MirrorMovement",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Precision",
+          "strength": 0.8,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 60,
+      "description": "Twin Vines (Shooter) \u2014 Precision: 12"
+    },
+    {
+      "levelId": 21,
+      "worldId": 2,
+      "worldIndex": 10,
+      "name": "Nightfall Mist",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 28,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 5,
+      "starThresholds": [
+        2800,
+        4300,
+        6400
+      ],
+      "movementPattern": "RandomDrift",
+      "fruitPool": [
+        "coconut",
+        "mango",
+        "grapes",
+        "pineapple",
+        "banana",
+        "watermelon"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Darkness",
+          "strength": 0.72,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 60,
+      "description": "Nightfall Mist (Slice) \u2014 SliceCount: 28"
+    },
+    {
+      "levelId": 22,
+      "worldId": 2,
+      "worldIndex": 11,
+      "name": "Jungle Endless",
+      "mode": "Slice",
+      "objectiveType": "Endless",
+      "targetCount": 35,
+      "timeLimitSeconds": 90,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        3200,
+        5000,
+        7400
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "coconut",
+        "mango",
+        "grapes",
+        "pineapple",
+        "banana",
+        "watermelon"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Endless",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Wind",
+          "strength": 2.0,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Jungle Endless (Slice) \u2014 Endless: 35"
+    },
+    {
+      "levelId": 23,
+      "worldId": 3,
+      "worldIndex": 1,
+      "name": "Terrace Rebound",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 11,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 18,
+      "maxLives": 3,
+      "difficulty": 4,
+      "starThresholds": [
+        1900,
+        3100,
+        4600
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "kiwi",
+        "lemon",
+        "orange"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.4,
+          "y": 0.8,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.4,
+          "y": 0.8,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 52,
+      "description": "Terrace Rebound (Shooter) \u2014 HitTargets: 11"
+    },
+    {
+      "levelId": 24,
+      "worldId": 3,
+      "worldIndex": 2,
+      "name": "Spring Volleys",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 26,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 5,
+      "starThresholds": [
+        2600,
+        4100,
+        6000
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "kiwi",
+        "lemon",
+        "orange",
+        "watermelon"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": 0.0,
+          "y": -1.2,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 60,
+      "description": "Spring Volleys (Slice) \u2014 SliceCount: 26"
+    },
+    {
+      "levelId": 25,
+      "worldId": 3,
+      "worldIndex": 3,
+      "name": "Float Court",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 12,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 18,
+      "maxLives": 3,
+      "difficulty": 5,
+      "starThresholds": [
+        2100,
+        3400,
+        5000
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "kiwi",
+        "lemon",
+        "orange",
+        "watermelon",
+        "mango",
+        "grapes"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "ReverseGravity",
+          "strength": -0.65,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.2,
+          "y": 2.2,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.2,
+          "y": 2.2,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 60,
+      "description": "Float Court (Shooter) \u2014 HitTargets: 12"
+    },
+    {
+      "levelId": 26,
+      "worldId": 3,
+      "worldIndex": 4,
+      "name": "Pinball Citrus",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 4800,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 5,
+      "starThresholds": [
+        3100,
+        4800,
+        7000
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "lemon",
+        "orange",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "SpeedRush",
+          "strength": 1.28,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.5,
+          "y": 0.0,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.5,
+          "y": 0.0,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 60,
+      "description": "Pinball Citrus (Slice) \u2014 Score: 4800"
+    },
+    {
+      "levelId": 27,
+      "worldId": 3,
+      "worldIndex": 5,
+      "name": "Bank Shot",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 10,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 14,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        2300,
+        3800,
+        5500
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "watermelon",
+        "kiwi",
+        "lemon"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Precision",
+          "strength": 0.85,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.6,
+          "y": 1.4,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.6,
+          "y": 1.4,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Barrier",
+          "x": 0.0,
+          "y": 0.3,
+          "width": 1.2,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Bank Shot (Shooter) \u2014 Precision: 10"
+    },
+    {
+      "levelId": 28,
+      "worldId": 3,
+      "worldIndex": 6,
+      "name": "Quake Court",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 30,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        3000,
+        4700,
+        6900
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "kiwi",
+        "lemon",
+        "orange",
+        "watermelon",
+        "mango",
+        "grapes"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Earthquake",
+          "strength": 0.45,
+          "interval": 9,
+          "duration": 3.2
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Quake Court (Slice) \u2014 SliceCount: 30"
+    },
+    {
+      "levelId": 29,
+      "worldId": 3,
+      "worldIndex": 7,
+      "name": "Inverted Bounce",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 13,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 19,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        2500,
+        4000,
+        5900
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "kiwi",
+        "lemon",
+        "orange",
+        "watermelon",
+        "mango",
+        "grapes"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "ReverseGravity",
+          "strength": -0.8,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.4,
+          "y": -0.4,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.4,
+          "y": -0.4,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Inverted Bounce (Shooter) \u2014 HitTargets: 13"
+    },
+    {
+      "levelId": 30,
+      "worldId": 3,
+      "worldIndex": 8,
+      "name": "Slow Ricochet",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 5200,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        3300,
+        5200,
+        7600
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "kiwi",
+        "lemon",
+        "orange",
+        "watermelon",
+        "mango",
+        "grapes"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "SlowMotion",
+          "strength": 0.55,
+          "interval": 11,
+          "duration": 4.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.1,
+          "y": 1.5,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.1,
+          "y": 1.5,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Slow Ricochet (Slice) \u2014 Score: 5200"
+    },
+    {
+      "levelId": 31,
+      "worldId": 3,
+      "worldIndex": 9,
+      "name": "Cross Bumper",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 14,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 20,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        2700,
+        4300,
+        6400
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "coconut",
+        "lemon",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Wind",
+          "strength": 2.2,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": 0.0,
+          "y": 0.9,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Barrier",
+          "x": 0.0,
+          "y": -0.4,
+          "width": 1.2,
+          "speed": 1.3,
+          "range": 1.6,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Cross Bumper (Shooter) \u2014 HitTargets: 14"
+    },
+    {
+      "levelId": 32,
+      "worldId": 3,
+      "worldIndex": 10,
+      "name": "Lights Out Court",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 12,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 18,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        2700,
+        4400,
+        6500
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "kiwi",
+        "lemon",
+        "orange",
+        "watermelon",
+        "mango",
+        "grapes"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Darkness",
+          "strength": 0.7,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.4,
+          "y": 1.1,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.4,
+          "y": 1.1,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 76,
+      "description": "Lights Out Court (Shooter) \u2014 HitTargets: 12"
+    },
+    {
+      "levelId": 33,
+      "worldId": 3,
+      "worldIndex": 11,
+      "name": "Arena Survival",
+      "mode": "Slice",
+      "objectiveType": "SurviveTime",
+      "targetCount": 55,
+      "timeLimitSeconds": 55,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        3600,
+        5500,
+        8200
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "kiwi",
+        "lemon",
+        "orange",
+        "watermelon",
+        "mango",
+        "grapes"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Survival",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Earthquake",
+          "strength": 0.35,
+          "interval": 12,
+          "duration": 2.5
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.5,
+          "y": 0.2,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.5,
+          "y": 0.2,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.22,
+      "coinReward": 76,
+      "description": "Arena Survival (Slice) \u2014 SurviveTime: 55"
+    },
+    {
+      "levelId": 34,
+      "worldId": 4,
+      "worldIndex": 1,
+      "name": "Orbital Ring",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 12,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 18,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        2500,
+        4000,
+        6000
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "peach",
+        "grapes"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "RotatingRing",
+          "x": 0.0,
+          "y": 1.4,
+          "width": 1.15,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 48.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Orbital Ring (Shooter) \u2014 HitTargets: 12"
+    },
+    {
+      "levelId": 35,
+      "worldId": 4,
+      "worldIndex": 2,
+      "name": "Spiral Slice",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 30,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        3300,
+        5100,
+        7500
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "peach",
+        "grapes",
+        "kiwi"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "RotatingRing",
+          "x": 0.0,
+          "y": 0.8,
+          "width": 1.15,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 55.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Spiral Slice (Slice) \u2014 SliceCount: 30"
+    },
+    {
+      "levelId": 36,
+      "worldId": 4,
+      "worldIndex": 3,
+      "name": "Zero-G Drift",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 13,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 18,
+      "maxLives": 3,
+      "difficulty": 6,
+      "starThresholds": [
+        2700,
+        4400,
+        6600
+      ],
+      "movementPattern": "FigureEight",
+      "fruitPool": [
+        "dragonfruit",
+        "peach",
+        "grapes",
+        "kiwi",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "ReverseGravity",
+          "strength": -0.45,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 68,
+      "description": "Zero-G Drift (Shooter) \u2014 HitTargets: 13"
+    },
+    {
+      "levelId": 37,
+      "worldId": 4,
+      "worldIndex": 4,
+      "name": "Comet Mirror",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 5800,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        3700,
+        5800,
+        8500
+      ],
+      "movementPattern": "MirroredPair",
+      "fruitPool": [
+        "dragonfruit",
+        "peach",
+        "grapes",
+        "kiwi",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "MirrorMovement",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "SpeedRush",
+          "strength": 1.25,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 76,
+      "description": "Comet Mirror (Slice) \u2014 Score: 5800"
+    },
+    {
+      "levelId": 38,
+      "worldId": 4,
+      "worldIndex": 5,
+      "name": "Eclipse Aim",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 12,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 15,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        2900,
+        4700,
+        7000
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "peach"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Darkness",
+          "strength": 0.78,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Precision",
+          "strength": 0.85,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "RotatingRing",
+          "x": 0.0,
+          "y": 1.2,
+          "width": 1.15,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 62.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 76,
+      "description": "Eclipse Aim (Shooter) \u2014 Precision: 12"
+    },
+    {
+      "levelId": 39,
+      "worldId": 4,
+      "worldIndex": 6,
+      "name": "Nebula Eight",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 32,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        3800,
+        5900,
+        8800
+      ],
+      "movementPattern": "FigureEight",
+      "fruitPool": [
+        "dragonfruit",
+        "peach",
+        "grapes",
+        "kiwi",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "SlowMotion",
+          "strength": 0.55,
+          "interval": 12,
+          "duration": 3.8
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 76,
+      "description": "Nebula Eight (Slice) \u2014 SliceCount: 32"
+    },
+    {
+      "levelId": 40,
+      "worldId": 4,
+      "worldIndex": 7,
+      "name": "Twin Orbits",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 14,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 20,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        3100,
+        4900,
+        7200
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "peach",
+        "grapes",
+        "kiwi",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Wind",
+          "strength": 2.5,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "RotatingRing",
+          "x": -1.1,
+          "y": 1.4,
+          "width": 1.0,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 65.0
+        },
+        {
+          "type": "RotatingRing",
+          "x": 1.1,
+          "y": 1.4,
+          "width": 1.0,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": -65.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 76,
+      "description": "Twin Orbits (Shooter) \u2014 HitTargets: 14"
+    },
+    {
+      "levelId": 41,
+      "worldId": 4,
+      "worldIndex": 8,
+      "name": "Solar Surge",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 6200,
+      "timeLimitSeconds": 55,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        4000,
+        6200,
+        9200
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "peach",
+        "grapes",
+        "kiwi",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "SpeedRush",
+          "strength": 1.4,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.22,
+      "coinReward": 76,
+      "description": "Solar Surge (Slice) \u2014 Score: 6200"
+    },
+    {
+      "levelId": 42,
+      "worldId": 4,
+      "worldIndex": 9,
+      "name": "Gravity Flip",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 15,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 21,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        3300,
+        5300,
+        7800
+      ],
+      "movementPattern": "FigureEight",
+      "fruitPool": [
+        "dragonfruit",
+        "coconut",
+        "peach"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "ReverseGravity",
+          "strength": -0.85,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Earthquake",
+          "strength": 0.35,
+          "interval": 11,
+          "duration": 2.5
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 84,
+      "description": "Gravity Flip (Shooter) \u2014 HitTargets: 15"
+    },
+    {
+      "levelId": 43,
+      "worldId": 4,
+      "worldIndex": 10,
+      "name": "Astral Mirror",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 13,
+      "timeLimitSeconds": 65,
+      "maxAmmo": 16,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        3400,
+        5400,
+        8000
+      ],
+      "movementPattern": "MirroredPair",
+      "fruitPool": [
+        "dragonfruit",
+        "grapes",
+        "lemon"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "MirrorMovement",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Darkness",
+          "strength": 0.65,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "RotatingRing",
+          "x": 0.0,
+          "y": 1.2,
+          "width": 1.15,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 72.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 84,
+      "description": "Astral Mirror (Shooter) \u2014 Precision: 13"
+    },
+    {
+      "levelId": 44,
+      "worldId": 4,
+      "worldIndex": 11,
+      "name": "Galaxy Endless",
+      "mode": "Slice",
+      "objectiveType": "Endless",
+      "targetCount": 45,
+      "timeLimitSeconds": 95,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        4500,
+        7000,
+        10200
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "peach",
+        "grapes",
+        "kiwi",
+        "strawberry",
+        "pineapple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Endless",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "ReverseGravity",
+          "strength": -0.4,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.24,
+      "coinReward": 84,
+      "description": "Galaxy Endless (Slice) \u2014 Endless: 45"
+    },
+    {
+      "levelId": 45,
+      "worldId": 5,
+      "worldIndex": 1,
+      "name": "Steel Gate",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 12,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 19,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        3000,
+        4800,
+        7100
+      ],
+      "movementPattern": "HorizontalPatrol",
+      "fruitPool": [
+        "cherry",
+        "coconut",
+        "pineapple"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Barrier",
+          "x": 0.0,
+          "y": 0.5,
+          "width": 1.6,
+          "speed": 1.6,
+          "range": 1.6,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Shield",
+          "x": 0.0,
+          "y": 1.8,
+          "width": 0.85,
+          "speed": 1.1,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 76,
+      "description": "Steel Gate (Shooter) \u2014 HitTargets: 12"
+    },
+    {
+      "levelId": 46,
+      "worldId": 5,
+      "worldIndex": 2,
+      "name": "Piston Blitz",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 32,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 7,
+      "starThresholds": [
+        3900,
+        6100,
+        9000
+      ],
+      "movementPattern": "VerticalPatrol",
+      "fruitPool": [
+        "cherry",
+        "coconut",
+        "pineapple",
+        "dragonfruit",
+        "watermelon",
+        "peach"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Barrier",
+          "x": -1.2,
+          "y": 0.2,
+          "width": 1.3,
+          "speed": 1.8,
+          "range": 1.3,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 76,
+      "description": "Piston Blitz (Slice) \u2014 SliceCount: 32"
+    },
+    {
+      "levelId": 47,
+      "worldId": 5,
+      "worldIndex": 3,
+      "name": "Shield Break",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 14,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 22,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        3300,
+        5200,
+        7800
+      ],
+      "movementPattern": "Stationary",
+      "fruitPool": [
+        "coconut",
+        "watermelon",
+        "cherry"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Shield",
+          "x": -1.1,
+          "y": 1.2,
+          "width": 0.8,
+          "speed": 0.8,
+          "range": 0.8,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Shield",
+          "x": 1.1,
+          "y": 1.2,
+          "width": 0.8,
+          "speed": -0.8,
+          "range": 0.8,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 84,
+      "description": "Shield Break (Shooter) \u2014 HitTargets: 14"
+    },
+    {
+      "levelId": 48,
+      "worldId": 5,
+      "worldIndex": 4,
+      "name": "Factory Quake",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 6800,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        4300,
+        6700,
+        9900
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "cherry",
+        "coconut",
+        "pineapple",
+        "dragonfruit",
+        "watermelon",
+        "peach"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Earthquake",
+          "strength": 0.55,
+          "interval": 8,
+          "duration": 3.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Barrier",
+          "x": 0.0,
+          "y": 0.6,
+          "width": 1.4,
+          "speed": 2.0,
+          "range": 1.4,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 84,
+      "description": "Factory Quake (Slice) \u2014 Score: 6800"
+    },
+    {
+      "levelId": 49,
+      "worldId": 5,
+      "worldIndex": 5,
+      "name": "Iron Gauntlet",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 13,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 16,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        3500,
+        5600,
+        8400
+      ],
+      "movementPattern": "HorizontalPatrol",
+      "fruitPool": [
+        "cherry",
+        "dragonfruit",
+        "peach"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Precision",
+          "strength": 0.9,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Wind",
+          "strength": 2.8,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Shield",
+          "x": 0.0,
+          "y": 1.0,
+          "width": 0.9,
+          "speed": 1.4,
+          "range": 1.6,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Barrier",
+          "x": 0.0,
+          "y": -0.3,
+          "width": 1.5,
+          "speed": -1.5,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 84,
+      "description": "Iron Gauntlet (Shooter) \u2014 Precision: 13"
+    },
+    {
+      "levelId": 50,
+      "worldId": 5,
+      "worldIndex": 6,
+      "name": "Blackout Line",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 34,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        4200,
+        6600,
+        9800
+      ],
+      "movementPattern": "RandomDrift",
+      "fruitPool": [
+        "cherry",
+        "coconut",
+        "pineapple",
+        "dragonfruit",
+        "watermelon",
+        "peach"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Darkness",
+          "strength": 0.8,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "SpeedRush",
+          "strength": 1.28,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.4,
+          "y": 0.6,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.4,
+          "y": 0.6,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 84,
+      "description": "Blackout Line (Slice) \u2014 SliceCount: 34"
+    },
+    {
+      "levelId": 51,
+      "worldId": 5,
+      "worldIndex": 7,
+      "name": "Double Gate",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 15,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 22,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        3700,
+        5900,
+        8700
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "cherry",
+        "coconut",
+        "pineapple",
+        "dragonfruit",
+        "watermelon",
+        "peach"
+      ],
+      "physicsModifiers": [],
+      "obstacles": [
+        {
+          "type": "Barrier",
+          "x": -0.8,
+          "y": 0.2,
+          "width": 1.3,
+          "speed": 1.9,
+          "range": 1.4,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Barrier",
+          "x": 0.8,
+          "y": 1.5,
+          "width": 1.3,
+          "speed": -1.9,
+          "range": 1.4,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 84,
+      "description": "Double Gate (Shooter) \u2014 HitTargets: 15"
+    },
+    {
+      "levelId": 52,
+      "worldId": 5,
+      "worldIndex": 8,
+      "name": "Overclock",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 7400,
+      "timeLimitSeconds": 55,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 9,
+      "starThresholds": [
+        4800,
+        7500,
+        11000
+      ],
+      "movementPattern": "MirroredPair",
+      "fruitPool": [
+        "cherry",
+        "coconut",
+        "pineapple",
+        "dragonfruit",
+        "watermelon",
+        "peach"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "SpeedRush",
+          "strength": 1.48,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "MirrorMovement",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 92,
+      "description": "Overclock (Slice) \u2014 Score: 7400"
+    },
+    {
+      "levelId": 53,
+      "worldId": 5,
+      "worldIndex": 9,
+      "name": "Magnet Press",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 16,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 23,
+      "maxLives": 3,
+      "difficulty": 9,
+      "starThresholds": [
+        3900,
+        6200,
+        9200
+      ],
+      "movementPattern": "FigureEight",
+      "fruitPool": [
+        "cherry",
+        "coconut",
+        "pineapple",
+        "dragonfruit",
+        "watermelon",
+        "peach"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "ReverseGravity",
+          "strength": -0.7,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Wind",
+          "strength": 2.4,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Shield",
+          "x": 0.0,
+          "y": 1.4,
+          "width": 0.9,
+          "speed": 1.7,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 92,
+      "description": "Magnet Press (Shooter) \u2014 HitTargets: 16"
+    },
+    {
+      "levelId": 54,
+      "worldId": 5,
+      "worldIndex": 10,
+      "name": "Vault Precision",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 14,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 17,
+      "maxLives": 3,
+      "difficulty": 9,
+      "starThresholds": [
+        4100,
+        6500,
+        9600
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "cherry",
+        "dragonfruit",
+        "coconut"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Precision",
+          "strength": 0.92,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Darkness",
+          "strength": 0.68,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.4,
+          "y": 1.2,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.4,
+          "y": 1.2,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Shield",
+          "x": 0.0,
+          "y": 0.8,
+          "width": 0.85,
+          "speed": 1.5,
+          "range": 1.4,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 92,
+      "description": "Vault Precision (Shooter) \u2014 Precision: 14"
+    },
+    {
+      "levelId": 55,
+      "worldId": 5,
+      "worldIndex": 11,
+      "name": "Assembly Survival",
+      "mode": "Slice",
+      "objectiveType": "SurviveTime",
+      "targetCount": 60,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 9,
+      "starThresholds": [
+        5000,
+        7800,
+        11500
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "cherry",
+        "coconut",
+        "pineapple",
+        "dragonfruit",
+        "watermelon",
+        "peach"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Survival",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Earthquake",
+          "strength": 0.45,
+          "interval": 10,
+          "duration": 3.0
+        },
+        {
+          "type": "SpeedRush",
+          "strength": 1.25,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.24,
+      "coinReward": 92,
+      "description": "Assembly Survival (Slice) \u2014 SurviveTime: 60"
+    },
+    {
+      "levelId": 56,
+      "worldId": 6,
+      "worldIndex": 1,
+      "name": "Arena Warmup",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 36,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 8,
+      "starThresholds": [
+        4600,
+        7200,
+        10500
+      ],
+      "movementPattern": "ArcBallistic",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "pineapple",
+        "watermelon",
+        "coconut",
+        "mango",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "SpeedRush",
+          "strength": 1.3,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.24,
+      "coinReward": 84,
+      "description": "Arena Warmup (Slice) \u2014 SliceCount: 36"
+    },
+    {
+      "levelId": 57,
+      "worldId": 6,
+      "worldIndex": 2,
+      "name": "Shield Breakers",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 16,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 22,
+      "maxLives": 3,
+      "difficulty": 9,
+      "starThresholds": [
+        4200,
+        6700,
+        9900
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "pineapple",
+        "watermelon",
+        "coconut",
+        "mango",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Wind",
+          "strength": 2.6,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Shield",
+          "x": -1.1,
+          "y": 1.1,
+          "width": 0.85,
+          "speed": 1.2,
+          "range": 1.2,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Shield",
+          "x": 1.1,
+          "y": 1.1,
+          "width": 0.85,
+          "speed": -1.2,
+          "range": 1.2,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 92,
+      "description": "Shield Breakers (Shooter) \u2014 HitTargets: 16"
+    },
+    {
+      "levelId": 58,
+      "worldId": 6,
+      "worldIndex": 3,
+      "name": "BOSS: Mega Watermelon",
+      "mode": "Shooter",
+      "objectiveType": "DefeatBoss",
+      "targetCount": 1,
+      "timeLimitSeconds": 90,
+      "maxAmmo": 32,
+      "maxLives": 4,
+      "difficulty": 9,
+      "starThresholds": [
+        5500,
+        8800,
+        13000
+      ],
+      "movementPattern": "HorizontalPatrol",
+      "fruitPool": [
+        "watermelon",
+        "apple"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Earthquake",
+          "strength": 0.4,
+          "interval": 15,
+          "duration": 2.5
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Shield",
+          "x": 0.0,
+          "y": 0.4,
+          "width": 0.9,
+          "speed": 1.6,
+          "range": 1.8,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": {
+        "bossId": "boss_melon",
+        "displayName": "Mega Watermelon Juggernaut",
+        "meshName": "Boss_MegaWatermelon",
+        "totalHp": 24,
+        "phases": 3,
+        "attackInterval": 6.5,
+        "minionFruit": "watermelon"
+      },
+      "specialFruitChance": 0.14,
+      "coinReward": 152,
+      "description": "BOSS: Mega Watermelon (Shooter) \u2014 DefeatBoss: 1"
+    },
+    {
+      "levelId": 59,
+      "worldId": 6,
+      "worldIndex": 4,
+      "name": "Aftershock Blitz",
+      "mode": "Slice",
+      "objectiveType": "Score",
+      "targetCount": 8200,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 9,
+      "starThresholds": [
+        5200,
+        8200,
+        12000
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "pineapple",
+        "watermelon",
+        "coconut",
+        "mango",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Earthquake",
+          "strength": 0.5,
+          "interval": 9,
+          "duration": 2.8
+        },
+        {
+          "type": "SpeedRush",
+          "strength": 1.35,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": -1.5,
+          "y": 0.5,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        },
+        {
+          "type": "Bumper",
+          "x": 1.5,
+          "y": 0.5,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 92,
+      "description": "Aftershock Blitz (Slice) \u2014 Score: 8200"
+    },
+    {
+      "levelId": 60,
+      "worldId": 6,
+      "worldIndex": 5,
+      "name": "Phantom Orbit",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 15,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 18,
+      "maxLives": 3,
+      "difficulty": 9,
+      "starThresholds": [
+        4500,
+        7200,
+        10800
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "pineapple",
+        "watermelon",
+        "coconut",
+        "mango",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Darkness",
+          "strength": 0.72,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Precision",
+          "strength": 0.9,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "RotatingRing",
+          "x": 0.0,
+          "y": 1.3,
+          "width": 1.15,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 78.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 92,
+      "description": "Phantom Orbit (Shooter) \u2014 Precision: 15"
+    },
+    {
+      "levelId": 61,
+      "worldId": 6,
+      "worldIndex": 6,
+      "name": "BOSS: Royal Pineapple",
+      "mode": "Slice",
+      "objectiveType": "DefeatBoss",
+      "targetCount": 1,
+      "timeLimitSeconds": 95,
+      "maxAmmo": 0,
+      "maxLives": 4,
+      "difficulty": 9,
+      "starThresholds": [
+        6200,
+        9800,
+        14500
+      ],
+      "movementPattern": "FigureEight",
+      "fruitPool": [
+        "pineapple",
+        "mango",
+        "banana"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Wind",
+          "strength": 2.8,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Barrier",
+          "x": 0.0,
+          "y": -0.4,
+          "width": 1.3,
+          "speed": 1.8,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": {
+        "bossId": "boss_pineapple",
+        "displayName": "Royal Pineapple Colossus",
+        "meshName": "Boss_RoyalPineapple",
+        "totalHp": 28,
+        "phases": 3,
+        "attackInterval": 5.8,
+        "minionFruit": "pineapple"
+      },
+      "specialFruitChance": 0.14,
+      "coinReward": 152,
+      "description": "BOSS: Royal Pineapple (Slice) \u2014 DefeatBoss: 1"
+    },
+    {
+      "levelId": 62,
+      "worldId": 6,
+      "worldIndex": 7,
+      "name": "Gravity Vortex",
+      "mode": "Shooter",
+      "objectiveType": "HitTargets",
+      "targetCount": 18,
+      "timeLimitSeconds": 70,
+      "maxAmmo": 24,
+      "maxLives": 3,
+      "difficulty": 10,
+      "starThresholds": [
+        4800,
+        7700,
+        11400
+      ],
+      "movementPattern": "FigureEight",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "pineapple",
+        "watermelon",
+        "coconut",
+        "mango",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "ReverseGravity",
+          "strength": -0.75,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Wind",
+          "strength": 3.0,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Bumper",
+          "x": 0.0,
+          "y": 0.8,
+          "width": 1.4,
+          "speed": 0.0,
+          "range": 1.5,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 100,
+      "description": "Gravity Vortex (Shooter) \u2014 HitTargets: 18"
+    },
+    {
+      "levelId": 63,
+      "worldId": 6,
+      "worldIndex": 8,
+      "name": "Twin Mirror Chaos",
+      "mode": "Slice",
+      "objectiveType": "SliceCount",
+      "targetCount": 42,
+      "timeLimitSeconds": 60,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 10,
+      "starThresholds": [
+        5600,
+        8800,
+        13000
+      ],
+      "movementPattern": "MirroredPair",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "pineapple",
+        "watermelon",
+        "coconut",
+        "mango",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "MirrorMovement",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "SpeedRush",
+          "strength": 1.42,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.25,
+      "coinReward": 100,
+      "description": "Twin Mirror Chaos (Slice) \u2014 SliceCount: 42"
+    },
+    {
+      "levelId": 64,
+      "worldId": 6,
+      "worldIndex": 9,
+      "name": "Crown Trials",
+      "mode": "Shooter",
+      "objectiveType": "Precision",
+      "targetCount": 16,
+      "timeLimitSeconds": 75,
+      "maxAmmo": 20,
+      "maxLives": 3,
+      "difficulty": 10,
+      "starThresholds": [
+        5200,
+        8400,
+        12500
+      ],
+      "movementPattern": "BounceArena",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "coconut"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Precision",
+          "strength": 0.95,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Darkness",
+          "strength": 0.65,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Earthquake",
+          "strength": 0.35,
+          "interval": 11,
+          "duration": 2.2
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "Shield",
+          "x": 0.0,
+          "y": 1.2,
+          "width": 0.9,
+          "speed": 1.8,
+          "range": 1.6,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": null,
+      "specialFruitChance": 0.14,
+      "coinReward": 100,
+      "description": "Crown Trials (Shooter) \u2014 Precision: 16"
+    },
+    {
+      "levelId": 65,
+      "worldId": 6,
+      "worldIndex": 10,
+      "name": "Master Survival",
+      "mode": "Slice",
+      "objectiveType": "SurviveTime",
+      "targetCount": 75,
+      "timeLimitSeconds": 75,
+      "maxAmmo": 0,
+      "maxLives": 3,
+      "difficulty": 10,
+      "starThresholds": [
+        6500,
+        10200,
+        15000
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "pineapple",
+        "watermelon",
+        "coconut",
+        "mango",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Survival",
+          "strength": 1.0,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "SpeedRush",
+          "strength": 1.38,
+          "interval": 0.0,
+          "duration": 0.0
+        },
+        {
+          "type": "Wind",
+          "strength": 2.2,
+          "interval": 0.0,
+          "duration": 0.0
+        }
+      ],
+      "obstacles": [],
+      "boss": null,
+      "specialFruitChance": 0.26,
+      "coinReward": 100,
+      "description": "Master Survival (Slice) \u2014 SurviveTime: 75"
+    },
+    {
+      "levelId": 66,
+      "worldId": 6,
+      "worldIndex": 11,
+      "name": "BOSS: Dragon Sovereign",
+      "mode": "Shooter",
+      "objectiveType": "DefeatBoss",
+      "targetCount": 1,
+      "timeLimitSeconds": 120,
+      "maxAmmo": 40,
+      "maxLives": 5,
+      "difficulty": 10,
+      "starThresholds": [
+        8000,
+        12800,
+        18500
+      ],
+      "movementPattern": "CircularOrbit",
+      "fruitPool": [
+        "dragonfruit",
+        "cherry",
+        "kiwi"
+      ],
+      "physicsModifiers": [
+        {
+          "type": "Earthquake",
+          "strength": 0.45,
+          "interval": 14,
+          "duration": 2.5
+        },
+        {
+          "type": "Darkness",
+          "strength": 0.55,
+          "interval": 18,
+          "duration": 4.0
+        }
+      ],
+      "obstacles": [
+        {
+          "type": "RotatingRing",
+          "x": 0.0,
+          "y": 1.3,
+          "width": 1.2,
+          "speed": 0.0,
+          "range": 0.0,
+          "rotationSpeed": 68.0
+        },
+        {
+          "type": "Shield",
+          "x": 0.0,
+          "y": 0.2,
+          "width": 0.85,
+          "speed": 1.9,
+          "range": 1.8,
+          "rotationSpeed": 0.0
+        }
+      ],
+      "boss": {
+        "bossId": "boss_dragon",
+        "displayName": "Dragon Fruit Sovereign",
+        "meshName": "Boss_DragonSovereign",
+        "totalHp": 36,
+        "phases": 3,
+        "attackInterval": 5.0,
+        "minionFruit": "dragonfruit"
+      },
+      "specialFruitChance": 0.14,
+      "coinReward": 160,
+      "description": "BOSS: Dragon Sovereign (Shooter) \u2014 DefeatBoss: 1"
+    }
+  ]
+}

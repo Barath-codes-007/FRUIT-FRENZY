@@ -1,0 +1,66 @@
+# Unity generated folders
+FruitFrenzyUnity/[Ll]ibrary/
+FruitFrenzyUnity/[Tt]emp/
+FruitFrenzyUnity/[Oo]bj/
+FruitFrenzyUnity/[Bb]uild/
+FruitFrenzyUnity/[Bb]uilds/
+FruitFrenzyUnity/[Ll]ogs/
+FruitFrenzyUnity/[Uu]ser[Ss]ettings/
+FruitFrenzyUnity/[Mm]emoryCaptures/
+FruitFrenzyUnity/[Rr]ecordings/
+FruitFrenzyUnity/Assets/AssetStoreTools*
+FruitFrenzyUnity/Assets/AddressableAssetsData/*/*.bin*
+FruitFrenzyUnity/*.csproj
+FruitFrenzyUnity/*.unityproj
+FruitFrenzyUnity/*.sln
+FruitFrenzyUnity/*.suo
+FruitFrenzyUnity/*.tmp
+FruitFrenzyUnity/*.user
+FruitFrenzyUnity/*.userprefs
+FruitFrenzyUnity/*.pidb
+FruitFrenzyUnity/*.booproj
+FruitFrenzyUnity/*.svd
+FruitFrenzyUnity/*.pdb
+FruitFrenzyUnity/*.mdb
+FruitFrenzyUnity/*.opendb
+FruitFrenzyUnity/*.VC.db
+FruitFrenzyUnity/*.pidb.meta
+FruitFrenzyUnity/*.pdb.meta
+FruitFrenzyUnity/*.mdb.meta
+FruitFrenzyUnity/sysinfo.txt
+FruitFrenzyUnity/crashlytics-build.properties
+
+# iOS / Xcode build outputs
+*.ipa
+*.dSYM.zip
+*.dSYM
+Pods/
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Blender backup files
+*.blend1
+*.blend2
+*.blend@
+BlenderAssets/renders/tmp/
+
+# Web dependencies & build outputs
+node_modules/
+FruitFrenzyWeb/node_modules/
+FruitFrenzyWeb/dist/
+FruitFrenzyWeb/.vite/
+*.tsbuildinfo
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# OS & Python
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.py[cod]
+*.log

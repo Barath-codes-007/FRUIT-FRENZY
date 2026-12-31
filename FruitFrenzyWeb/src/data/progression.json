@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "fruitSkins": [
+    {
+      "id": "skin_classic",
+      "name": "Fresh Harvest",
+      "cost": 0,
+      "tintHex": "#FFFFFF",
+      "metallic": 0.0,
+      "smoothness": 0.65
+    },
+    {
+      "id": "skin_gloss",
+      "name": "Glazed Market",
+      "cost": 250,
+      "tintHex": "#FFF5E1",
+      "metallic": 0.05,
+      "smoothness": 0.92
+    },
+    {
+      "id": "skin_frost",
+      "name": "Frostbite Rind",
+      "cost": 500,
+      "tintHex": "#BAE6FD",
+      "metallic": 0.12,
+      "smoothness": 0.9
+    },
+    {
+      "id": "skin_gilded",
+      "name": "Artisan Gold Leaf",
+      "cost": 950,
+      "tintHex": "#FDE68A",
+      "metallic": 0.72,
+      "smoothness": 0.88
+    }
+  ],
+  "sliceTrails": [
+    {
+      "id": "trail_ivory",
+      "name": "Ivory Blade",
+      "cost": 0,
+      "startHex": "#FFFFFF",
+      "endHex": "#FFEDD5"
+    },
+    {
+      "id": "trail_citrus",
+      "name": "Citrus Flare",
+      "cost": 200,
+      "startHex": "#FDE047",
+      "endHex": "#FF7A1A"
+    },
+    {
+      "id": "trail_emerald",
+      "name": "Emerald Breeze",
+      "cost": 350,
+      "startHex": "#BBF7D0",
+      "endHex": "#16A34A"
+    },
+    {
+      "id": "trail_aurora",
+      "name": "Aurora Ribbon",
+      "cost": 700,
+      "startHex": "#67E8F9",
+      "endHex": "#EC4899"
+    }
+  ],
+  "launcherSkins": [
+    {
+      "id": "launcher_orchard",
+      "name": "Cedar Orchard",
+      "cost": 0,
+      "meshName": "Launcher_Orchard"
+    },
+    {
+      "id": "launcher_bamboo",
+      "name": "Jungle Bamboo",
+      "cost": 400,
+      "meshName": "Launcher_Bamboo"
+    },
+    {
+      "id": "launcher_brass",
+      "name": "Royal Brass",
+      "cost": 850,
+      "meshName": "Launcher_Brass"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach_first_slice",
+      "title": "First Cut",
+      "description": "Slice your first fruit.",
+      "target": 1,
+      "metric": "totalSlices",
+      "coinReward": 40
+    },
+    {
+      "id": "ach_slice_100",
+      "title": "Juice Artisan",
+      "description": "Slice 100 fruits across any mode.",
+      "target": 100,
+      "metric": "totalSlices",
+      "coinReward": 120
+    },
+    {
+      "id": "ach_slice_500",
+      "title": "Orchard Legend",
+      "description": "Slice 500 fruits total.",
+      "target": 500,
+      "metric": "totalSlices",
+      "coinReward": 350
+    },
+    {
+      "id": "ach_combo_5",
+      "title": "Sweet Rhythm",
+      "description": "Reach a 5x combo multiplier.",
+      "target": 5,
+      "metric": "bestCombo",
+      "coinReward": 80
+    },
+    {
+      "id": "ach_combo_10",
+      "title": "Chaos Conductor",
+      "description": "Reach a 10x combo multiplier.",
+      "target": 10,
+      "metric": "bestCombo",
+      "coinReward": 220
+    },
+    {
+      "id": "ach_crit_25",
+      "title": "Laser Precision",
+      "description": "Land 25 critical center slices.",
+      "target": 25,
+      "metric": "totalCriticals",
+      "coinReward": 150
+    },
+    {
+      "id": "ach_shot_50",
+      "title": "Sharpshooter",
+      "description": "Hit 50 targets with the launcher.",
+      "target": 50,
+      "metric": "totalHits",
+      "coinReward": 120
+    },
+    {
+      "id": "ach_stars_30",
+      "title": "Star Collector",
+      "description": "Earn 30 stars across levels.",
+      "target": 30,
+      "metric": "totalStars",
+      "coinReward": 160
+    },
+    {
+      "id": "ach_stars_100",
+      "title": "Constellation",
+      "description": "Earn 100 stars across levels.",
+      "target": 100,
+      "metric": "totalStars",
+      "coinReward": 400
+    },
+    {
+      "id": "ach_world_3",
+      "title": "Arena Contender",
+      "description": "Unlock World 3: Bounce Arena.",
+      "target": 3,
+      "metric": "highestWorld",
+      "coinReward": 140
+    },
+    {
+      "id": "ach_world_6",
+      "title": "Champion's Gate",
+      "description": "Unlock World 6: Fruit Boss Arena.",
+      "target": 6,
+      "metric": "highestWorld",
+      "coinReward": 300
+    },
+    {
+      "id": "ach_boss_1",
+      "title": "Melon Crusher",
+      "description": "Defeat Mega Watermelon Juggernaut.",
+      "target": 1,
+      "metric": "bossesDefeated",
+      "coinReward": 250
+    },
+    {
+      "id": "ach_boss_3",
+      "title": "Sovereign Slayer",
+      "description": "Defeat all 3 fruit bosses.",
+      "target": 3,
+      "metric": "bossesDefeated",
+      "coinReward": 600
+    },
+    {
+      "id": "ach_codex_all",
+      "title": "Master Botanist",
+      "description": "Discover all 14 standard fruits.",
+      "target": 14,
+      "metric": "fruitsDiscovered",
+      "coinReward": 250
+    },
+    {
+      "id": "ach_coins_1000",
+      "title": "Golden Harvest",
+      "description": "Earn 1,000 lifetime coins.",
+      "target": 1000,
+      "metric": "lifetimeCoins",
+      "coinReward": 200
+    }
+  ],
+  "dailyChallenges": [
+    {
+      "id": "daily_slice",
+      "title": "Daily Slice Blitz",
+      "metric": "dailySlices",
+      "target": 40,
+      "coinReward": 120
+    },
+    {
+      "id": "daily_combo",
+      "title": "Combo Fever",
+      "metric": "dailyBestCombo",
+      "target": 6,
+      "coinReward": 140
+    },
+    {
+      "id": "daily_crit",
+      "title": "Centerline Cuts",
+      "metric": "dailyCriticals",
+      "target": 12,
+      "coinReward": 150
+    },
+    {
+      "id": "daily_shots",
+      "title": "Bullseye Run",
+      "metric": "dailyHits",
+      "target": 25,
+      "coinReward": 130
+    },
+    {
+      "id": "daily_stars",
+      "title": "Three-Star Spark",
+      "metric": "dailyThreeStars",
+      "target": 2,
+      "coinReward": 180
+    },
+    {
+      "id": "daily_special",
+      "title": "Rare Harvest",
+      "metric": "dailySpecials",
+      "target": 5,
+      "coinReward": 160
+    },
+    {
+      "id": "daily_levels",
+      "title": "Orchard Tour",
+      "metric": "dailyLevelsCleared",
+      "target": 4,
+      "coinReward": 150
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "FRUIT FRENZY",
+  "short_name": "Fruit Frenzy",
+  "description": "Universal cross-device browser arcade game — Slice it. Shoot it. Master the chaos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#231914",
+  "theme_color": "#FF7A1A",
+  "categories": ["games", "entertainment", "arcade"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

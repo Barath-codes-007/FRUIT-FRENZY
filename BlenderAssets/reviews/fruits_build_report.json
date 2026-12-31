@@ -1,0 +1,160 @@
+{
+  "fruits": {
+    "Apple": {
+      "whole_tris": 832,
+      "halfL_tris": 422,
+      "halfR_tris": 498,
+      "materials": [
+        "M_Apple_Skin",
+        "M_Wood_Cedar",
+        "M_Leaf",
+        "M_Apple_Inside"
+      ]
+    },
+    "Watermelon": {
+      "whole_tris": 976,
+      "halfL_tris": 514,
+      "halfR_tris": 566,
+      "materials": [
+        "M_Watermelon_Skin",
+        "M_Wood_Cedar",
+        "M_Watermelon_Inside"
+      ]
+    },
+    "Orange": {
+      "whole_tris": 740,
+      "halfL_tris": 390,
+      "halfR_tris": 410,
+      "materials": [
+        "M_Orange_Skin",
+        "M_Leaf",
+        "M_Orange_Inside"
+      ]
+    },
+    "Pineapple": {
+      "whole_tris": 1000,
+      "halfL_tris": 574,
+      "halfR_tris": 574,
+      "materials": [
+        "M_Pineapple_Skin",
+        "M_Leaf",
+        "M_Pineapple_Inside"
+      ]
+    },
+    "Banana": {
+      "whole_tris": 336,
+      "halfL_tris": 176,
+      "halfR_tris": 176,
+      "materials": [
+        "M_Banana_Skin",
+        "M_Banana_Inside"
+      ]
+    },
+    "Strawberry": {
+      "whole_tris": 692,
+      "halfL_tris": 372,
+      "halfR_tris": 372,
+      "materials": [
+        "M_Strawberry_Skin",
+        "M_Leaf",
+        "M_Strawberry_Inside"
+      ]
+    },
+    "Coconut": {
+      "whole_tris": 660,
+      "halfL_tris": 360,
+      "halfR_tris": 360,
+      "materials": [
+        "M_Coconut_Skin",
+        "M_Coconut_Inside"
+      ]
+    },
+    "Mango": {
+      "whole_tris": 812,
+      "halfL_tris": 532,
+      "halfR_tris": 508,
+      "materials": [
+        "M_Mango_Skin",
+        "M_Wood_Cedar",
+        "M_Mango_Inside"
+      ]
+    },
+    "Grapes": {
+      "whole_tris": 2032,
+      "halfL_tris": 1170,
+      "halfR_tris": 1242,
+      "materials": [
+        "M_Grapes_Skin",
+        "M_Wood_Cedar",
+        "M_Leaf",
+        "M_Grapes_Inside"
+      ]
+    },
+    "Kiwi": {
+      "whole_tris": 572,
+      "halfL_tris": 312,
+      "halfR_tris": 312,
+      "materials": [
+        "M_Kiwi_Skin",
+        "M_Kiwi_Inside"
+      ]
+    },
+    "Lemon": {
+      "whole_tris": 660,
+      "halfL_tris": 360,
+      "halfR_tris": 360,
+      "materials": [
+        "M_Lemon_Skin",
+        "M_Lemon_Inside"
+      ]
+    },
+    "DragonFruit": {
+      "whole_tris": 980,
+      "halfL_tris": 510,
+      "halfR_tris": 530,
+      "materials": [
+        "M_DragonFruit_Skin",
+        "M_Leaf",
+        "M_DragonFruit_Inside"
+      ]
+    },
+    "Peach": {
+      "whole_tris": 740,
+      "halfL_tris": 390,
+      "halfR_tris": 410,
+      "materials": [
+        "M_Peach_Skin",
+        "M_Leaf",
+        "M_Peach_Inside"
+      ]
+    },
+    "Cherry": {
+      "whole_tris": 996,
+      "halfL_tris": 476,
+      "halfR_tris": 632,
+      "materials": [
+        "M_Cherry_Skin",
+        "M_Leaf",
+        "M_Cherry_Inside"
+      ]
+    }
+  },
+  "specials": {
+    "Golden": {
+      "tris": 864
+    },
+    "Frozen": {
+      "tris": 880
+    },
+    "Rainbow": {
+      "tris": 1056
+    },
+    "Giant": {
+      "tris": 1056
+    },
+    "Mystery": {
+      "tris": 1056
+    }
+  },
+  "errors": []
+}

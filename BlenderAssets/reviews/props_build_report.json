@@ -1,0 +1,93 @@
+{
+  "Boss_MegaWatermelon": {
+    "tris": 2104,
+    "materials": [
+      "M_Watermelon_Skin",
+      "M_Metal_Steel",
+      "M_Metal_Brass"
+    ]
+  },
+  "Boss_RoyalPineapple": {
+    "tris": 1628,
+    "materials": [
+      "M_Pineapple_Skin",
+      "M_Leaf",
+      "M_Metal_Brass"
+    ]
+  },
+  "Boss_DragonSovereign": {
+    "tris": 1744,
+    "materials": [
+      "M_DragonFruit_Skin",
+      "M_Leaf",
+      "M_Special_Mystery"
+    ]
+  },
+  "Launcher_Orchard": {
+    "tris": 1512,
+    "materials": [
+      "M_Wood_Cedar",
+      "M_Metal_Brass"
+    ]
+  },
+  "Launcher_Bamboo": {
+    "tris": 1512,
+    "materials": [
+      "M_Bamboo",
+      "M_Wood_Cedar"
+    ]
+  },
+  "Launcher_Brass": {
+    "tris": 1512,
+    "materials": [
+      "M_Metal_Steel",
+      "M_Metal_Brass"
+    ]
+  },
+  "Prop_MovingBarrier": {
+    "tris": 180,
+    "materials": [
+      "M_Wood_Cedar",
+      "M_Metal_Steel"
+    ]
+  },
+  "Prop_SteelShield": {
+    "tris": 380,
+    "materials": [
+      "M_Metal_Steel",
+      "M_Metal_Brass"
+    ]
+  },
+  "Prop_BounceBumper": {
+    "tris": 476,
+    "materials": [
+      "M_Bounce_Terracotta",
+      "M_Metal_Brass"
+    ]
+  },
+  "Prop_RotatingRing": {
+    "tris": 688,
+    "materials": [
+      "M_Metal_Brass",
+      "M_Metal_Steel"
+    ]
+  },
+  "Prop_OrchardCrate": {
+    "tris": 60,
+    "materials": [
+      "M_Wood_Cedar"
+    ]
+  },
+  "Prop_FencePost": {
+    "tris": 60,
+    "materials": [
+      "M_Wood_Cedar"
+    ]
+  },
+  "Prop_Pedestal": {
+    "tris": 76,
+    "materials": [
+      "M_Metal_Steel"
+    ]
+  }
+}
